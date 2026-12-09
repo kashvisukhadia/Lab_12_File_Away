@@ -1,0 +1,3 @@
+Hello!
+Welcome to Lab 12 Java
+This is the final assignment!
